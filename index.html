@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10234d">
+  <meta name="description" content="SETOP SCHOOLS Digital Portal">
+  <title>SETOP SCHOOLS | Digital Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-shade"></div>
+    <div class="hero-inner">
+      <img class="school-logo" src="assets/school-logo.jpg" alt="SETOP SCHOOLS crest">
+      <div class="school-heading">
+        <p class="eyebrow">THE BEDROCK OF ACADEMIC EXCELLENCE</p>
+        <h1>SETOP SCHOOLS</h1>
+        <p class="school-levels">PRE-SCHOOL <span>•</span> PRIMARY <span>•</span> COLLEGE</p>
+        <p class="motto">“The Bedrock of Academic Excellence”</p>
+      </div>
+      <div class="contact-panel">
+        <p><strong>School Portal</strong> <span>Learning, progress and excellence in one place.</span></p>
+        <p><b>Campus 1:</b> 5, Okobaba Street, Ebute Meta (East), Lagos State</p>
+        <p><b>Campus 2:</b> 5, Femi Akinsete Street, Imoyeni Bus Stop, Agbede Meeting, Agric-Ikorodu, Lagos State</p>
+        <p><b>Tel:</b> +234 803 304 8192 &nbsp;|&nbsp; +234 802 519 4401</p>
+        <p><b>Email:</b> info@setopschools.edu.ng</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a class="nav-link active" href="#home">⌂ <span>Home</span></a>
+    <button class="nav-link" data-role="student">Student / Parent Portal</button>
+    <button class="nav-link" data-role="teacher">Teacher / Staff Portal</button>
+    <button class="nav-link admin-link" data-role="admin">Admin / Principal</button>
+  </nav>
+
+  <main>
+    <section class="welcome-layout">
+      <div class="welcome-copy">
+        <span class="tag">WELCOME</span>
+        <h2>Your school. Your progress. Your future.</h2>
+        <p>Access student records, manage classroom assessments and view academic reports through the SETOP SCHOOLS Digital Portal.</p>
+        <div class="feature-pills"><span>Secure access</span><span>Easy result checking</span><span>Past sessions</span></div>
+      </div>
+      <div class="login-card" id="login">
+        <div class="login-top">
+          <div class="mini-crest">S</div>
+          <div><h2 id="login-title">Portal Login</h2><p id="login-subtitle">Choose your portal to continue.</p></div>
+        </div>
+        <div class="role-tabs" role="group" aria-label="Choose portal">
+          <button class="role-tab selected" data-role="student">Student</button>
+          <button class="role-tab" data-role="teacher">Teacher</button>
+          <button class="role-tab" data-role="admin">Admin</button>
+        </div>
+        <form id="login-form">
+          <label for="username">Username / Admission Number</label>
+          <input id="username" name="username" autocomplete="username" placeholder="Enter username or admission number" required>
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+            <button type="button" id="toggle-password" aria-label="Show password">Show</button>
+          </div>
+          <div id="secret-wrap" class="hidden">
+            <label for="secret">Staff / Admin secret access code</label>
+            <input id="secret" name="secret" type="password" placeholder="Enter your access code">
+            <small>Required for staff and administrator access.</small>
+          </div>
+          <button class="primary-btn" type="submit">Sign in <span>→</span></button>
+          <p class="login-note" id="login-note">Students and parents should use the admission number and password supplied by the school.</p>
+          <p class="demo-note">Preview mode: sign-in is a front-end demonstration. Secure accounts will be connected before live school use.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="quick-section">
+      <div class="section-heading"><span class="tag">PORTAL FEATURES</span><h2>Everything in one place</h2><p>Simple tools for school administrators, teachers and families.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">▤</div><h3>Student Records</h3><p>Manage student profiles, admission numbers, classes and passport photographs.</p></article>
+        <article class="feature-card"><div class="feature-icon">✎</div><h3>Easy Score Entry</h3><p>Enter First Test (20), Second Test (20) and Examination (60), with automatic totals.</p></article>
+        <article class="feature-card"><div class="feature-icon">⇧</div><h3>Bulk Score Import</h3><p>Prepare to import class scores from a spreadsheet, with checks before saving.</p></article>
+        <article class="feature-card"><div class="feature-icon">▣</div><h3>Printable Reports</h3><p>View and print student report sheets with photographs and admission numbers.</p></article>
+      </div>
+    </section>
+
+    <section class="showcase">
+      <img src="assets/primary-pupils.png" alt="SETOP primary pupils">
+      <div><span class="tag">PRE-SCHOOL & PRIMARY</span><h2>Growing with confidence</h2><p>A welcoming learning environment where every learner matters.</p></div>
+    </section>
+    <section class="showcase reverse">
+      <img src="assets/school-building-students.png" alt="SETOP school building and college students">
+      <div><span class="tag">COLLEGE</span><h2>Building tomorrow's leaders</h2><p>Supporting students as they learn, develop and prepare for the future.</p></div>
+    </section>
+  </main>
+
+  <footer><img src="assets/school-logo.jpg" alt="" /><div><strong>SETOP SCHOOLS</strong><p>The Bedrock of Academic Excellence</p></div><small>© <span id="year"></span> SETOP SCHOOLS. All rights reserved.</small></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
