@@ -1,44 +1,30 @@
-# SETOP SCHOOLS Digital Portal — starter website
+# SETOP SCHOOLS Digital Portal — complete front-end package
 
-This ZIP contains a responsive front-end starter website for SETOP SCHOOLS.
+This package contains the updated responsive portal interface and the supplied school images. It includes the Student/Parent, Teacher/Staff and Admin login screens, registration and password-recovery forms, password show/hide, school information, and responsive layouts.
 
-## Included
-- School logo and supplied school photographs in `assets/`
-- Blue, white, navy and gold visual theme
-- Responsive horizontal navigation
-- Student/Parent, Teacher/Staff and Admin/Principal login selection
-- Password show/hide control
-- School information and portal feature sections
-- Mobile-friendly layout
+## Important before real school use
+This is the **front-end package**, not a production-ready school database. Login, registration, password reset, student records, score saving, Excel import and report-card generation are not connected to a secure server yet. The forms deliberately do not save passwords or student information in the browser. Do not enter real student data or publish this as a working account system.
 
-## Preview locally
-Open `index.html` in a modern browser.
+A live system still requires a secure backend/database, role-based permissions, server-side secret-code verification, admission-number uniqueness checks, teacher score entry, admin corrections, result history, and printable PDF report cards. The secret codes ADMIN2026 and STAFF2026 must be kept on the server only and must never be placed in app.js or any public website file.
 
-## Deploy to Vercel
-1. Extract this ZIP on your computer.
-2. Create a GitHub repository and upload the contents of this folder (the `index.html` file should be at the repository root).
-3. In Vercel, choose **Add New → Project**, import that GitHub repository and deploy.
-4. No build command is required for this static starter site.
+## Preview
+Open `index.html` in a modern browser. The pages and navigation display; account actions show a message that secure server connection is required.
 
-You can also use Vercel's static deployment flow if available in your account.
+## Deploy the front-end to Vercel
+1. Extract this ZIP.
+2. Upload the **contents** of the `setop_schools_portal` folder to the root of the GitHub repository. `index.html` must be at the repository root.
+3. Vercel should redeploy automatically after the GitHub commit.
+4. No build command is needed for this static front-end.
 
-## Important: this is the visual starter, not the live portal yet
-The login form is a front-end preview only. It does not create or verify accounts, save scores, upload Excel files, store student photographs, or generate real report PDFs. Do not enter real student information into this preview.
+## School information
+- Campus 1: 5, Okobaba Street, Ebute Meta (East), Lagos State.
+- Campus 2: 5, Femi Akinsete Street, Imoyeni Bus Stop, Agbede Meeting, Agric-Ikorodu, Lagos State.
+- Telephone: 08149445306, 08062635770, 08173041794.
+- Email: setop2006@yahoo.com.
 
-Before the school uses it, the next development stage must add:
-- Supabase database and secure authentication
-- Server-side role permissions for admin, teachers and students/parents
-- Secure admin/staff access-code validation (never expose secret codes in browser JavaScript)
-- Student/class/subject/session/term records
-- Teacher score entry (Test 1 /20, Test 2 /20, Exam /60, total /100)
-- Optional validated Excel bulk import
-- Admin corrections and audit history
-- Student result access and printable PDF report cards with student photos
-- Backups and appropriate privacy controls
-
-## Contact details
-Campus addresses updated from the school's latest instructions:
-- Campus 1 (Main): 5, Okobaba Street, Ebute Meta (East), Lagos State.
-- Campus 2 (Annex): 5, Femi Akinsete Street, Imoyeni Bus Stop, Agbede Meeting, Agric-Ikorodu, Lagos State.
-
-The phone numbers and email in this starter are still the ones shown in the screenshot reference. Confirm them before publishing.
+## Files
+- `index.html` — page structure and portal forms
+- `styles.css` — responsive visual design
+- `app.js` — front-end interactions only
+- `assets/` — school logo and school photographs
+- `vercel.json` — static hosting configuration

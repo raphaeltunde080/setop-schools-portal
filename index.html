@@ -1,102 +1,18 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10234d">
-  <meta name="description" content="SETOP SCHOOLS Digital Portal">
-  <title>SETOP SCHOOLS | Digital Portal</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10234d"><title>SETOP SCHOOLS | Digital Portal</title><link rel="stylesheet" href="styles.css">
+<style>
+.auth-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}.text-btn{border:0;background:none;color:#174b9a;text-decoration:underline;font-weight:700;cursor:pointer;padding:6px}.extra-card{max-width:900px;margin:28px auto;padding:24px;background:#fff;border-radius:18px;box-shadow:0 8px 30px #10234d12}.extra-card h2{color:#10234d}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.extra-card label{display:block;font-weight:700;margin:10px 0 5px}.extra-card input,.extra-card select,.extra-card textarea{width:100%;padding:12px;border:1px solid #ccd5e4;border-radius:8px}.extra-card button,.primary-btn{cursor:pointer}.hidden{display:none!important}.table-wrap{overflow:auto}.data-table{width:100%;border-collapse:collapse;margin:14px 0}.data-table th,.data-table td{border:1px solid #d7deea;padding:9px;text-align:left}.data-table input{min-width:75px}.notice{background:#fff4d7;border-left:4px solid #e0a400;padding:12px;margin:12px 0;color:#473500}.dashboard-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.secondary-btn{padding:10px 16px;border:1px solid #174b9a;border-radius:8px;background:white;color:#174b9a;font-weight:700}.small-note{font-size:.86rem;color:#5c6678}.result-head{text-align:center}.result-head img{width:75px}.print-only{display:none}@media print{body *{visibility:hidden}.print-area,.print-area *{visibility:visible}.print-area{position:absolute;inset:0;width:100%;padding:20px}.print-only{display:block}}
+</style></head>
 <body>
-  <header class="hero" id="home">
-    <div class="hero-shade"></div>
-    <div class="hero-inner">
-      <img class="school-logo" src="assets/school-logo.jpg" alt="SETOP SCHOOLS crest">
-      <div class="school-heading">
-        <p class="eyebrow">THE BEDROCK OF ACADEMIC EXCELLENCE</p>
-        <h1>SETOP SCHOOLS</h1>
-        <p class="school-levels">PRE-SCHOOL <span>•</span> PRIMARY <span>•</span> COLLEGE</p>
-        <p class="motto">“The Bedrock of Academic Excellence”</p>
-      </div>
-      <div class="contact-panel">
-        <p><strong>School Portal</strong> <span>Learning, progress and excellence in one place.</span></p>
-        <p><b>Campus 1:</b> 5, Okobaba Street, Ebute Meta (East), Lagos State</p>
-        <p><b>Campus 2:</b> 5, Femi Akinsete Street, Imoyeni Bus Stop, Agbede Meeting, Agric-Ikorodu, Lagos State</p>
-        <p><b>Tel:</b> 08149445306 &nbsp;|&nbsp; 08062635770 &nbsp;|&nbsp; 08173041794</p>
-        <p><b>Email:</b> setop2006@yahoo.com</p>
-      </div>
-    </div>
-  </header>
-
-  <nav class="main-nav" aria-label="Main navigation">
-    <a class="nav-link active" href="#home">⌂ <span>Home</span></a>
-    <button class="nav-link" data-role="student">Student / Parent Portal</button>
-    <button class="nav-link" data-role="teacher">Teacher / Staff Portal</button>
-    <button class="nav-link admin-link" data-role="admin">Admin / Principal</button>
-  </nav>
-
-  <main>
-    <section class="welcome-layout">
-      <div class="welcome-copy">
-        <span class="tag">WELCOME</span>
-        <h2>Your school. Your progress. Your future.</h2>
-        <p>Access student records, manage classroom assessments and view academic reports through the SETOP SCHOOLS Digital Portal.</p>
-        <div class="feature-pills"><span>Secure access</span><span>Easy result checking</span><span>Past sessions</span></div>
-      </div>
-      <div class="login-card" id="login">
-        <div class="login-top">
-          <div class="mini-crest">S</div>
-          <div><h2 id="login-title">Portal Login</h2><p id="login-subtitle">Choose your portal to continue.</p></div>
-        </div>
-        <div class="role-tabs" role="group" aria-label="Choose portal">
-          <button class="role-tab selected" data-role="student">Student</button>
-          <button class="role-tab" data-role="teacher">Teacher</button>
-          <button class="role-tab" data-role="admin">Admin</button>
-        </div>
-        <form id="login-form">
-          <label for="username">Username / Admission Number</label>
-          <input id="username" name="username" autocomplete="username" placeholder="Enter username or admission number" required>
-          <label for="password">Password</label>
-          <div class="password-wrap">
-            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
-            <button type="button" id="toggle-password" aria-label="Show password">Show</button>
-          </div>
-          <div id="secret-wrap" class="hidden">
-            <label for="secret">Staff / Admin secret access code</label>
-            <input id="secret" name="secret" type="password" placeholder="Enter your access code">
-            <small>Required for staff and administrator access.</small>
-          </div>
-          <button class="primary-btn" type="submit">Sign in <span>→</span></button>
-          <p class="login-note" id="login-note">Students and parents should use the admission number and password supplied by the school.</p>
-          <p class="demo-note">Preview mode: sign-in is a front-end demonstration. Secure accounts will be connected before live school use.</p>
-        </form>
-      </div>
-    </section>
-
-    <section class="quick-section">
-      <div class="section-heading"><span class="tag">PORTAL FEATURES</span><h2>Everything in one place</h2><p>Simple tools for school administrators, teachers and families.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><div class="feature-icon">▤</div><h3>Student Records</h3><p>Manage student profiles, admission numbers, classes and passport photographs.</p></article>
-        <article class="feature-card"><div class="feature-icon">✎</div><h3>Easy Score Entry</h3><p>Enter First Test (20), Second Test (20) and Examination (60), with automatic totals.</p></article>
-        <article class="feature-card"><div class="feature-icon">⇧</div><h3>Bulk Score Import</h3><p>Prepare to import class scores from a spreadsheet, with checks before saving.</p></article>
-        <article class="feature-card"><div class="feature-icon">▣</div><h3>Printable Reports</h3><p>View and print student report sheets with photographs and admission numbers.</p></article>
-      </div>
-    </section>
-
-    <section class="showcase">
-      <img src="assets/primary-pupils.png" alt="SETOP primary pupils">
-      <div><span class="tag">PRE-SCHOOL & PRIMARY</span><h2>Growing with confidence</h2><p>A welcoming learning environment where every learner matters.</p></div>
-    </section>
-    <section class="showcase reverse">
-      <img src="assets/school-building-students.png" alt="SETOP school building and college students">
-      <div><span class="tag">COLLEGE</span><h2>Building tomorrow's leaders</h2><p>Supporting students as they learn, develop and prepare for the future.</p></div>
-    </section>
-  </main>
-
-  <footer><img src="assets/school-logo.jpg" alt="" /><div><strong>SETOP SCHOOLS</strong><p>The Bedrock of Academic Excellence</p></div><small>© <span id="year"></span> SETOP SCHOOLS. All rights reserved.</small></footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<header class="hero" id="home"><div class="hero-shade"></div><div class="hero-inner"><img class="school-logo" src="assets/school-logo.jpg" alt="SETOP SCHOOLS logo"><div class="school-heading"><p class="eyebrow">THE BEDROCK OF ACADEMIC EXCELLENCE</p><h1>SETOP SCHOOLS</h1><p class="school-levels">PRE-SCHOOL <span>•</span> PRIMARY <span>•</span> COLLEGE</p><p class="motto">“The Bedrock of Academic Excellence”</p></div><div class="contact-panel"><p><strong>School Digital Portal</strong> <span>Learning, progress and excellence in one place.</span></p><p><b>Campus 1:</b> 5, Okobaba Street, Ebute Meta (East), Lagos State</p><p><b>Campus 2:</b> 5, Femi Akinsete Street, Imoyeni Bus Stop, Agbede Meeting, Agric-Ikorodu, Lagos State</p><p><b>Tel:</b> 08149445306 | 08062635770 | 08173041794</p><p><b>Email:</b> setop2006@yahoo.com</p></div></div></header>
+<nav class="main-nav"><a class="nav-link active" href="#home">⌂ <span>Home</span></a><button class="nav-link" data-role="student">Student / Parent Portal</button><button class="nav-link" data-role="teacher">Teacher / Staff Portal</button><button class="nav-link admin-link" data-role="admin">Admin / Principal</button></nav>
+<main><section class="welcome-layout"><div class="welcome-copy"><span class="tag">WELCOME</span><h2>Your school. Your progress. Your future.</h2><p>Access student records, manage classroom assessments and view academic reports through the SETOP SCHOOLS Digital Portal.</p><div class="feature-pills"><span>Secure access</span><span>Easy result checking</span><span>Past sessions</span></div></div>
+<div class="login-card" id="login"><div class="login-top"><div class="mini-crest">S</div><div><h2 id="login-title">Student / Parent Login</h2><p id="login-subtitle">Sign in to your student / parent account.</p></div></div><div class="role-tabs"><button class="role-tab selected" data-role="student">Student</button><button class="role-tab" data-role="teacher">Teacher</button><button class="role-tab" data-role="admin">Admin</button></div>
+<form id="login-form"><label for="username">Username / Full name</label><input id="username" autocomplete="username" placeholder="Enter your registered username" required><div id="admission-login"><label for="admission-login-no">Admission number</label><input id="admission-login-no" placeholder="Enter admission number"></div><label for="password">Password</label><div class="password-wrap"><input id="password" type="password" autocomplete="current-password" placeholder="Enter password" required><button type="button" id="toggle-password">Show</button></div><button class="primary-btn" type="submit">Sign in →</button><p class="login-note" id="login-note">Use your registered username, admission number and password.</p><div class="auth-actions"><button class="text-btn" type="button" id="open-register">Create account</button><button class="text-btn" type="button" id="open-reset">Forgot password?</button></div></form></div></section>
+<section id="register-panel" class="extra-card hidden"><h2>Create an account</h2><div class="notice">Registration is a demonstration in this package. Do not enter real school or student information until a secure database is connected.</div><form id="register-form"><div class="form-grid"><div><label>Account type</label><select id="reg-role"><option value="student">Student</option><option value="teacher">Teacher / Staff</option><option value="admin">Admin</option></select></div><div><label>Full name / Username</label><input id="reg-username" required></div><div id="reg-admission-wrap"><label>Admission number</label><input id="reg-admission"></div><div id="reg-secret-wrap"><label>Secret access code</label><input id="reg-secret" type="password"></div><div><label>Password</label><input id="reg-password" type="password" minlength="8" required></div><div><label>Confirm password</label><input id="reg-confirm" type="password" minlength="8" required></div></div><button class="primary-btn" type="submit">Register</button><button class="text-btn" type="button" data-close>Cancel</button></form></section>
+<section id="reset-panel" class="extra-card hidden"><h2>Reset your password</h2><div class="notice">This preview cannot securely verify secret codes or change a live account password. Live recovery must be handled by the server.</div><form id="reset-form"><div class="form-grid"><div><label>Account type</label><select id="reset-role"><option value="student">Student</option><option value="teacher">Teacher / Staff</option><option value="admin">Admin</option></select></div><div><label>Registered username / Full name</label><input id="reset-username" required></div><div id="reset-admission-wrap"><label>Admission number (students)</label><input id="reset-admission"></div><div id="reset-secret-wrap" class="hidden"><label>Secret access code</label><input id="reset-secret" type="password"></div><div><label>New password</label><input id="reset-password" type="password" minlength="8" required></div><div><label>Confirm new password</label><input id="reset-confirm" type="password" minlength="8" required></div></div><button class="primary-btn" type="submit">Reset password</button><button class="text-btn" type="button" data-close>Cancel</button></form></section>
+<section id="dashboard" class="extra-card hidden"></section>
+<section class="quick-section"><div class="section-heading"><span class="tag">PORTAL FEATURES</span><h2>Everything in one place</h2><p>Simple tools for school administrators, teachers and families.</p></div><div class="feature-grid"><article class="feature-card"><div class="feature-icon">▤</div><h3>Student Records</h3><p>Manage student profiles, admission numbers, classes and passport photographs.</p></article><article class="feature-card"><div class="feature-icon">✎</div><h3>Easy Score Entry</h3><p>Enter First Test (20), Second Test (20) and Examination (60), with automatic totals.</p></article><article class="feature-card"><div class="feature-icon">⇧</div><h3>Bulk Score Import</h3><p>Spreadsheet import can be connected in the live school system.</p></article><article class="feature-card"><div class="feature-icon">▣</div><h3>Printable Reports</h3><p>View and print student report sheets with photographs and admission numbers.</p></article></div></section><section class="showcase"><img src="assets/primary-pupils.png" alt="SETOP primary pupils"><div><span class="tag">PRE-SCHOOL & PRIMARY</span><h2>Growing with confidence</h2><p>A welcoming learning environment where every learner matters.</p></div></section><section class="showcase reverse"><img src="assets/school-building-students.png" alt="SETOP school building and college students"><div><span class="tag">COLLEGE</span><h2>Building tomorrow's leaders</h2><p>Supporting students as they learn, develop and prepare for the future.</p></div></section></main>
+<footer><img src="assets/school-logo.jpg" alt=""><div><strong>SETOP SCHOOLS</strong><p>The Bedrock of Academic Excellence</p></div><small>© <span id="year"></span> SETOP SCHOOLS. All rights reserved.</small></footer><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
